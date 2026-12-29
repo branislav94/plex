@@ -5,6 +5,7 @@ services:
   plex:
     container_name: plex
     image: lscr.io/linuxserver/plex:latest
+    pull_policy: always   # svaki Deploy povlači najnoviju sliku (tako se Plex ažurira)
     environment:
       - PUID=0
       - PGID=0
